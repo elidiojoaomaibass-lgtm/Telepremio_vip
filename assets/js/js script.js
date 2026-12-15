@@ -385,7 +385,7 @@ function unlockActivation() {
   state.vslUnlocked = true;
   state.dataConfirmed = true;
   saveState();
-  document.getElementById('wa-link').href = 'https://darkpay.live/pay?produto=751f9a9b-35f1-41e2-b60b-6d65dc117e4f';
+  document.getElementById('wa-link').href = 'https://evoluxprod.vercel.app/checkout?id=0c927045-ad0a-44af-afbb-18892a786a2d&name=Tele+Pr%C3%A9mio&price=250';
   document.getElementById('unlock-pending').classList.add('hidden');
   document.getElementById('confirmed-box').classList.remove('hidden');
   sfx.success();
@@ -429,7 +429,7 @@ function restoreState() {
     }
 
     if (state.currentScreen === 'premio' && (state.vslUnlocked || state.dataConfirmed)) {
-      document.getElementById('wa-link').href = 'https://darkpay.live/pay?produto=751f9a9b-35f1-41e2-b60b-6d65dc117e4f';
+      document.getElementById('wa-link').href = 'https://evoluxprod.vercel.app/checkout?id=0c927045-ad0a-44af-afbb-18892a786a2d&name=Tele+Pr%C3%A9mio&price=250';
       document.getElementById('unlock-pending').classList.add('hidden');
       document.getElementById('confirmed-box').classList.remove('hidden');
     }
