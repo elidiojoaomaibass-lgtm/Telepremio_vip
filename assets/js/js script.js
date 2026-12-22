@@ -298,10 +298,10 @@ function loadVturbPlayer() {
   if (vturbLoaded) return;
   vturbLoaded = true;
   const s = document.createElement('script');
-  s.src = 'https://scripts.converteai.net/b84a3569-ff0c-4d02-84fd-238d1b43388e/players/6b085afffce408bc4f68c942/v4/player.js';
+  s.src = 'https://scripts.converteai.net/7fc23792-b168-4a6a-9885-8c11234e9436/players/6b268e3e2d8f6cd01c3d6c1d/v4/player.js';
   s.async = true;
   s.onload = () => {
-    const playerEl = document.getElementById('vid-6b085afffce408bc4f68c942');
+    const playerEl = document.getElementById('vid-6b268e3e2d8f6cd01c3d6c1d');
     if (playerEl && !state.vslActivated) {
       playerEl.addEventListener('player:ready', () => {
         try {
@@ -340,7 +340,7 @@ function startVslCountdown() {
   }, 1000);
 }
 function getVturbInstance() {
-  const el = document.getElementById('vid-6b085afffce408bc4f68c942');
+  const el = document.getElementById('vid-6b268e3e2d8f6cd01c3d6c1d');
   if (el && (typeof el.mute === 'function' || typeof el.unmute === 'function')) return el;
   if (window.smartplayer && Array.isArray(window.smartplayer.instances) && window.smartplayer.instances[0]) {
     return window.smartplayer.instances[0];
@@ -385,7 +385,7 @@ function unlockActivation() {
   state.vslUnlocked = true;
   state.dataConfirmed = true;
   saveState();
-  document.getElementById('wa-link').href = 'https://evoluxprod.vercel.app/checkout?id=0c927045-ad0a-44af-afbb-18892a786a2d&name=Tele+Pr%C3%A9mio&price=250';
+  document.getElementById('wa-link').href = 'https://darkpay.live/pay?produto=751f9a9b-35f1-41e2-b60b-6d65dc117e4f';
   document.getElementById('unlock-pending').classList.add('hidden');
   document.getElementById('confirmed-box').classList.remove('hidden');
   sfx.success();
@@ -429,7 +429,7 @@ function restoreState() {
     }
 
     if (state.currentScreen === 'premio' && (state.vslUnlocked || state.dataConfirmed)) {
-      document.getElementById('wa-link').href = 'https://evoluxprod.vercel.app/checkout?id=0c927045-ad0a-44af-afbb-18892a786a2d&name=Tele+Pr%C3%A9mio&price=250';
+      document.getElementById('wa-link').href = 'https://darkpay.live/pay?produto=751f9a9b-35f1-41e2-b60b-6d65dc117e4f';
       document.getElementById('unlock-pending').classList.add('hidden');
       document.getElementById('confirmed-box').classList.remove('hidden');
     }
